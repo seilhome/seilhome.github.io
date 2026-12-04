@@ -1,0 +1,19 @@
+/* Header logo size adjustment only — 2026-12-04 */
+body.official-inspired.editorial-rebuild .site-header .brand img {
+  width: 232px;
+  max-width: none;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+/* The logo asset itself already includes the complex name. Avoid redundant tiny side-copy. */
+body.official-inspired.editorial-rebuild .site-header .brand-copy { display: none; }
+@media (max-width: 1100px) {
+  body.official-inspired.editorial-rebuild .site-header .brand img { width: 190px; }
+}
+@media (max-width: 800px) {
+  body.official-inspired.editorial-rebuild .site-header .brand img { width: 165px; }
+}
+@media (max-width: 390px) {
+  body.official-inspired.editorial-rebuild .site-header .brand img { width: 145px; }
+}

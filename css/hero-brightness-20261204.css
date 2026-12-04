@@ -1,0 +1,37 @@
+/* Only the main hero: restore the aerial image brightness without changing the rest of the site. */
+body.official-inspired .premier-hero .hero-photo > img {
+  filter: saturate(1.03) brightness(1.03) contrast(1.02);
+}
+body.official-inspired .premier-hero .hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg,
+    rgba(7, 22, 30, .13) 0%,
+    rgba(7, 22, 30, .20) 24%,
+    rgba(7, 22, 30, .32) 48%,
+    rgba(7, 22, 30, .28) 71%,
+    rgba(7, 22, 30, .38) 100%);
+}
+/* Keep the title legible while the apartment rendering remains bright. */
+body.official-inspired .premier-hero .official-masthead {
+  text-shadow: 0 2px 15px rgba(0, 0, 0, .42);
+}
+body.official-inspired .premier-hero h1,
+body.official-inspired .premier-hero h1 span {
+  color: #fff !important;
+  text-shadow: 0 3px 15px rgba(0, 0, 0, .78), 0 1px 4px rgba(0, 0, 0, .75);
+}
+@media (max-width: 800px) {
+  body.official-inspired .premier-hero .hero-photo > img {
+    filter: saturate(1.02) brightness(1.01) contrast(1.02);
+  }
+  body.official-inspired .premier-hero .hero-photo::after {
+    background: linear-gradient(180deg,
+      rgba(7, 22, 30, .16) 0%,
+      rgba(7, 22, 30, .23) 30%,
+      rgba(7, 22, 30, .38) 65%,
+      rgba(7, 22, 30, .40) 100%);
+  }
+}

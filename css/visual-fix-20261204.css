@@ -1,0 +1,22 @@
+/* Patch: replace stretched brochure screenshots with real landscape photography.
+   Preserve original lead forms, tracking, blog links and all scripts. */
+body.official-inspired .feature-editorial{min-height:560px}
+body.official-inspired .feature-editorial>div{min-height:560px;background-color:#2a393d;background-size:cover;background-repeat:no-repeat;background-position:center}
+body.official-inspired .feature-editorial .feature-left{background-image:linear-gradient(0deg,rgba(14,25,30,.77),rgba(17,25,31,.02) 75%),url('../images/interiors/125-living.webp')}
+body.official-inspired .feature-editorial .feature-right{background-image:linear-gradient(0deg,rgba(14,25,30,.77),rgba(17,25,31,.02) 75%),url('../images/hero-aerial.jpg')}
+body.official-inspired .scenic-feature{min-height:560px;background-image:linear-gradient(90deg,rgba(13,32,39,.82),rgba(13,32,39,.42) 52%,rgba(13,32,39,.07)),url('../images/hero-aerial.jpg');background-size:cover;background-position:center 51%;background-repeat:no-repeat}
+body.official-inspired .new-overview{padding:92px 24px 76px}
+body.official-inspired .new-overview h2{font-size:clamp(34px,4vw,59px);line-height:1.3;margin:20px 0 14px}
+body.official-inspired .new-overview-count{margin:45px auto 35px}
+body.official-inspired .feature-editorial h2{font-size:clamp(32px,3.05vw,48px)}
+body.official-inspired .scenic-content h2{font-size:clamp(37px,4vw,57px)}
+body.official-inspired .section .detail-image img,body.official-inspired .section .gallery-view img{object-fit:contain;max-width:100%}
+@media(max-width:800px){
+ body.official-inspired .feature-editorial{min-height:0}
+ body.official-inspired .feature-editorial>div{min-height:390px;padding:35px 25px}
+ body.official-inspired .scenic-feature{min-height:420px;background-position:54% center;padding:50px 26px}
+ body.official-inspired .new-overview{padding:68px 18px 55px}
+ body.official-inspired .new-overview h2{font-size:34px}
+ body.official-inspired .new-overview-count{margin:32px auto 25px}
+ body.official-inspired .scenic-content h2{font-size:36px}
+}

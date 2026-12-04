@@ -1,6 +1,6 @@
 /* Gangneung Lynn — consultation and visit renewal, 2026-09-18 */
-@font-face{font-family:'Lynn Sans';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/lynn-sans-regular.woff?v=20260919-r5') format('woff')}
-@font-face{font-family:'Lynn Sans';font-style:normal;font-weight:700;font-display:swap;src:url('../fonts/lynn-sans-bold.woff?v=20260919-r5') format('woff')}
+
+
 :root{--ink:#213b32;--text:#27362f;--muted:#70796f;--paper:#f8f7f2;--white:#fff;--line:#dce2d8;--accent:#ae8554;--green:#255b43;--soft:#eef2e9;--radius:20px;--shadow:0 16px 50px rgba(26,48,34,.08)}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:110px}

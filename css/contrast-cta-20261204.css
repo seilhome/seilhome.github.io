@@ -1,0 +1,71 @@
+/* Readability and CTA pass. All original analytics, blog and lead handling remain untouched. */
+body.official-inspired .premier-hero .hero-photo>img {
+  filter:saturate(.82) brightness(.72) contrast(1.08);
+}
+body.official-inspired .premier-hero .hero-photo:after {
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(180deg,rgba(8,22,28,.24) 0%,rgba(5,19,28,.53) 22%,rgba(5,20,29,.72) 46%,rgba(4,18,27,.65) 70%,rgba(5,19,27,.40) 100%);
+}
+body.official-inspired .premier-hero .official-masthead {
+  text-shadow:0 3px 18px rgba(0,0,0,.66),0 1px 3px rgba(0,0,0,.62);
+}
+body.official-inspired .premier-hero h1,body.official-inspired .premier-hero h1 span {
+  font-weight:600!important;color:#fff!important;
+  text-shadow:0 4px 22px rgba(0,0,0,.88),0 2px 5px rgba(0,0,0,.8);
+  letter-spacing:-.055em;
+}
+body.official-inspired .masthead-sub {font-weight:500; text-shadow:0 3px 10px rgba(0,0,0,.85)}
+body.official-inspired .masthead-buttons button {
+  font-size:16px; font-weight:700; padding:21px 30px;min-height:64px;min-width:236px;
+  box-shadow:0 8px 28px rgba(0,0,0,.18);
+}
+body.official-inspired .masthead-buttons button+button {background:rgba(8,31,40,.46)}
+body.official-inspired .masthead-buttons button:hover {transform:translateY(-2px);filter:brightness(1.08)}
+/* Emphasize actual clickable controls instead of tiny magazine-style links */
+body.official-inspired .feature-editorial a,
+body.official-inspired .scenic-feature .scenic-content>a {
+  display:inline-flex; align-items:center; justify-content:space-between;
+  min-height:59px; min-width:242px; padding:16px 21px; gap:24px;
+  font-size:16px; font-weight:700; letter-spacing:-.02em;
+  border:1px solid rgba(255,255,255,.90); border-radius:2px;
+  background:rgba(11,33,39,.76);color:#fff;
+  box-shadow:0 8px 22px rgba(0,0,0,.23);
+  text-decoration:none;transition:background .2s,transform .2s;
+}
+body.official-inspired .feature-editorial a:hover,
+body.official-inspired .scenic-feature .scenic-content>a:hover {
+  background:#f7f4ee; color:#14383b;transform:translateY(-2px);
+}
+body.official-inspired .feature-editorial a span {font-size:20px}
+body.official-inspired .feature-editorial h2,body.official-inspired .scenic-content h2 {
+  text-shadow:0 3px 16px rgba(0,0,0,.6);
+}
+/* Consultation band: previously dark heading on dark panel due to inherited specificity */
+body.official-inspired .quiet-inquiry-band {background:#163d42;color:#fff;padding:76px 0}
+body.official-inspired .quiet-inquiry-band .quiet-inquiry-inner h2 {
+  color:#fff!important;opacity:1!important;font-size:clamp(31px,3.1vw,47px);
+  font-weight:700;line-height:1.33;letter-spacing:-.045em;
+  text-shadow:0 1px 2px rgba(0,0,0,.24);
+}
+body.official-inspired .quiet-inquiry-band .quiet-inquiry-inner p {
+  color:#f1f5f2!important;font-size:16px;line-height:1.8;
+}
+body.official-inspired .quiet-inquiry-actions {gap:14px}
+body.official-inspired .quiet-inquiry-actions .btn {
+  min-height:62px;min-width:176px;padding:18px 22px;font-weight:750;font-size:16px;
+  border-radius:3px;line-height:1.35;
+}
+body.official-inspired .quiet-inquiry-actions .btn-primary {background:#f2d7a3;color:#132d32;border:1px solid #f2d7a3}
+body.official-inspired .quiet-inquiry-actions .btn-light {background:transparent;color:#fff;border:2px solid rgba(255,255,255,.9)}
+body.official-inspired .quiet-inquiry-actions .btn:hover {filter:brightness(1.1)}
+@media(max-width:800px){
+ body.official-inspired .premier-hero h1 {font-size:clamp(43px,10vw,67px);line-height:1.21}
+ body.official-inspired .premier-hero .hero-photo>img {filter:saturate(.85) brightness(.67) contrast(1.08)}
+ body.official-inspired .masthead-buttons button {width:100%;font-size:15px;padding:16px;min-height:56px;min-width:0}
+ body.official-inspired .feature-editorial a,body.official-inspired .scenic-feature .scenic-content>a {min-width:220px;font-size:15px;min-height:55px;padding:14px 18px}
+ body.official-inspired .quiet-inquiry-band{padding:55px 0}
+ body.official-inspired .quiet-inquiry-band .quiet-inquiry-inner h2{font-size:clamp(27px,6vw,35px)}
+ body.official-inspired .quiet-inquiry-band .quiet-inquiry-inner p{font-size:14px}
+ body.official-inspired .quiet-inquiry-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ body.official-inspired .quiet-inquiry-actions .btn{min-width:0;font-size:14px;padding:14px 8px;min-height:55px}
+}
