@@ -49,8 +49,7 @@
     }catch(_){/* 네트워크 오류 시 마지막으로 확인된 숫자를 유지합니다. */}
   }
   renderLeadCount(LEAD_COUNT_BASELINE);
-  refreshLeadCount();
-  setInterval(refreshLeadCount,60000);
+  // Consultation counters are intentionally removed from this design.
 
   // 메인 주요 사업정보 숫자 카운트 애니메이션
   (()=>{
@@ -249,8 +248,7 @@
         showComplete(form,kind,payload.consultType);
         track('lead_request_sent',{form_id:form.id,request_kind:kind,cta_position:payload.entryPoint,unit_type:payload.type||''});
         if(typeof window.clarity==='function') window.clarity('event',kind==='price'?'price_request':kind==='address'?'address_request':'consult_request');
-        renderLeadCount(displayedLeadCount+1);
-        setTimeout(refreshLeadCount,1800);
+        // Keep consultation submissions; no public consultation counter.
       }catch(_){
         error.replaceChildren(document.createTextNode('전송을 완료하지 못했습니다. 다시 시도하거나 '));
         const link=document.createElement('a');link.href='tel:033-920-0110';link.textContent='전화상담 버튼';error.append(link,document.createTextNode('을 이용해 주세요.'));
