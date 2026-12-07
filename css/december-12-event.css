@@ -59,3 +59,16 @@ body .visit-gift-popup h2 strong{font-size:1.06em;color:#b88e4a}
 .december-benefit-calc-note{font-size:12px!important;color:#6e756b!important;line-height:1.65!important;margin:9px 0!important}
 .december-example-number button{font-size:clamp(14px,1.2vw,17px);min-height:43px}
 @media(max-width:560px){.december-benefit-row{gap:8px}.december-benefit-row>span{font-size:13px}.december-benefit-row>span small{font-size:11px}.december-benefit-row>strong{font-size:20px}.december-example-number{padding:18px}}
+
+
+/* 2026-12-07 usability polish: popup wording and equal CTA buttons */
+body .visit-gift-popup h2{display:flex;flex-direction:column;align-items:center;gap:4px}
+body .visit-gift-popup h2 .benefit-popup-top{display:block;font-size:.82em;font-weight:700;letter-spacing:-.03em;color:#223f45}
+body .visit-gift-popup h2 .benefit-popup-base{display:block;font-size:.62em;font-weight:700;letter-spacing:-.03em;color:#40585d}
+body .visit-gift-popup h2 strong{display:block;white-space:nowrap;line-height:1.06}
+body.official-inspired .masthead-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:min(760px,calc(100% - 24px));margin-top:38px}
+body.official-inspired .masthead-buttons button{width:100%;min-width:0;min-height:68px;padding:20px 22px;font-size:clamp(15px,1.18vw,18px)!important;font-weight:750;line-height:1.35;text-align:center;justify-content:center}
+body.official-inspired .masthead-buttons button span{margin-left:10px;font-size:18px}
+body.official-inspired .hero-visit-gift{font-size:clamp(13px,1.06vw,15px)}
+@media(max-width:800px){body.official-inspired .masthead-buttons{display:flex;flex-direction:column;gap:9px;width:min(320px,100%);margin-top:27px}body.official-inspired .masthead-buttons button{min-height:58px;font-size:15px!important;padding:16px}}
+@media(max-width:600px){body .visit-gift-popup h2 .benefit-popup-top{font-size:.78em}body .visit-gift-popup h2 .benefit-popup-base{font-size:.58em}body .visit-gift-popup h2 strong{white-space:normal}}

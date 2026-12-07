@@ -1,0 +1,21 @@
+/* Visual-only refinement, 2026-12-07: retains the original photo, enquiry forms and integrations. */
+/* Keep event figure and its qualifier legible without distracting asterisks. */
+body.official-inspired .visit-gift-popup{width:min(470px,calc(100vw - 28px));max-width:470px}
+body.editorial-rebuild .visit-gift-popup-inner{padding:43px clamp(18px,3vw,38px) 27px}
+body.editorial-rebuild .visit-gift-popup h2{display:flex;flex-direction:column;align-items:center;gap:9px;margin:17px 0 13px;font-weight:700;line-height:1.18}
+body.editorial-rebuild .visit-gift-popup h2 .benefit-popup-top{font-size:clamp(25px,2.3vw,31px);font-weight:700;color:#1b3f41}
+body.editorial-rebuild .visit-gift-popup h2 .benefit-popup-base{font-size:clamp(18px,1.75vw,22px);font-weight:700;color:#75664f}
+body.editorial-rebuild .visit-gift-popup h2 strong{font-size:clamp(27px,3.05vw,38px)!important;white-space:nowrap;word-break:keep-all;letter-spacing:-.055em;line-height:1.15;color:#b58b4d}
+body.editorial-rebuild .visit-gift-popup p{font-size:14px;line-height:1.7;margin-bottom:20px}
+body.editorial-rebuild .visit-gift-popup small{font-size:11px;line-height:1.7;margin-top:15px;color:#747f7d}
+body.editorial-rebuild .visit-gift-popup .btn-primary{min-height:55px;font-size:15px;font-weight:750}
+body.editorial-rebuild .visit-gift-popup .btn-primary:hover{background:#24544b}
+body.editorial-rebuild .visit-gift-popup-close{width:42px;height:42px;right:6px;top:6px;border:1px solid #d9c59e;background:#fff;display:flex;align-items:center;justify-content:center;line-height:1}
+/* Exact, equal-sized primary calls to action on PC. */
+body.official-inspired .masthead-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:min(770px,calc(100% - 32px));margin-top:30px}
+body.official-inspired .masthead-buttons button{box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:10px;min-width:0!important;min-height:68px;padding:17px 20px;font-size:clamp(15px,1.2vw,18px)!important;line-height:1.35;font-weight:760;white-space:normal;word-break:keep-all;text-align:center;letter-spacing:-.025em}
+body.official-inspired .masthead-buttons button span{margin:0;font-size:18px;flex:none}
+body.official-inspired .masthead-buttons button:focus-visible,body.editorial-rebuild .visit-gift-popup button:focus-visible{outline:3px solid #e0bd7b;outline-offset:3px}
+body.official-inspired .hero-visit-gift{max-width:min(850px,calc(100% - 28px));font-size:clamp(12px,1.08vw,14px);text-align:center;line-height:1.6}
+@media(max-width:800px){body.official-inspired .masthead-buttons{display:flex;flex-direction:column;gap:10px;width:min(340px,100%);margin-top:25px}body.official-inspired .masthead-buttons button{width:100%;min-height:59px;font-size:15px!important;padding:15px 13px}body.official-inspired .hero-visit-gift{max-width:95%;font-size:12px}}
+@media(max-width:460px){body.editorial-rebuild .visit-gift-popup-inner{padding:37px 17px 24px}body.editorial-rebuild .visit-gift-popup h2 strong{font-size:clamp(25px,7.25vw,33px)!important}body.editorial-rebuild .visit-gift-popup h2 .benefit-popup-top{font-size:25px}body.editorial-rebuild .visit-gift-popup h2 .benefit-popup-base{font-size:18px}body.editorial-rebuild .visit-gift-popup p{font-size:13px}}
