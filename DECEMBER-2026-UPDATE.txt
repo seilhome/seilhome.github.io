@@ -1,0 +1,10 @@
+December 2026 website update
+
+Source: latest Gangneung_UmiLynn_Visit_Gift_Updated.zip
+Updated: homepage top ribbon, December 12% offer section, calculation example, FAQ, promo popup, price-info page.
+Removed: old 34-pyeong 5-million KRW support and 45/48 previous extra benefit copy.
+Preserved: original photos, Google Apps Script/lead forms, SMS links, blog links, site scripts, reservation gift (30,000 KRW).
+
+IMPORTANT: Confirm actual applicability and payment conditions with sales office.
+Use GitHub Desktop for upload because repository exceeds 100 files.
+This archive does not prove that live SMS delivery and database writing work; test after deployment.
