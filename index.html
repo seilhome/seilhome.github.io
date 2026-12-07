@@ -204,18 +204,20 @@ document.addEventListener('DOMContentLoaded',function(){
     if(visitButton) visitButton.click();
     if(typeof gtag==='function'){gtag('event','december12_popup_visit_click',{event_category:'lead'});}
   });}
-  function showGiftPopup(){
-    if(location.hash === '#forty-benefit' || document.querySelector('dialog[open]')) return;
+  var mobileLayout = window.matchMedia('(max-width: 800px), (pointer: coarse)').matches;
+  var shownKey = 'december12PopupShown_20261207';
+  if (!mobileLayout) {
+    try {
+      if (sessionStorage.getItem(shownKey)) return;
+    } catch (e) { /* Continue when storage is unavailable. */ }
+  }
+  window.setTimeout(function () {
+    if (location.hash === '#forty-benefit' || document.querySelector('dialog[open]')) return;
     giftPopup.showModal();
-    try{sessionStorage.setItem('december12PopupShown_20261207','1');}catch(e){}
-  }
-  try{
-    if(!sessionStorage.getItem('december12PopupShown_20261207')){
-      window.setTimeout(showGiftPopup,2200);
+    if (!mobileLayout) {
+      try { sessionStorage.setItem(shownKey, '1'); } catch (e) {}
     }
-  }catch(e){
-    window.setTimeout(showGiftPopup,2200);
-  }
+  }, 2200);
 });
 </script>
 </body></html>
